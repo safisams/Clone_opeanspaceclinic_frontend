@@ -1,0 +1,841 @@
+{
+ "order": [
+  "nadia-anjachak-she-her",
+  "lalage-bacon-m-s-w",
+  "maria-bezman-ccc-she-her-2",
+  "stephani-bogue-kerr-msw-she-her",
+  "khan",
+  "stephanie-boudreault",
+  "sarah-boyer",
+  "arianna-carosella-msw",
+  "shari-chankowsky-she-her-2-malek",
+  "evelyne-charron-smith-phd-she-her",
+  "yanina-chukhovich",
+  "rosemarie-cianci-pdt-she-her",
+  "isabelle-duguay",
+  "katie-fagen",
+  "genevieve-fauteux-mft-m-ed-she-her",
+  "elyssa",
+  "laura-fontil-phd",
+  "nate-fuks-phd-he-him",
+  "erika-gentile-phd-she-her",
+  "maude",
+  "linda-greenberg",
+  "alannah-gibson",
+  "kally-gicopoulos",
+  "julia-griffiths-ma-she-her",
+  "madison-hersh",
+  "caroline",
+  "margot-hovey",
+  "miriam-kirmayer",
+  "darcie-largan",
+  "beatrice-letellier",
+  "shira-levitt-msw",
+  "lew-lewis-m-ed",
+  "maria-rosariolopez-phd",
+  "verity-ly-msw-she-her",
+  "tamara-malinoff",
+  "julia-mashaal-msw-she-her",
+  "kathleen",
+  "julia-mignelli-she-her-2",
+  "vanessa-moman",
+  "andrew-murchison-bsw-he-him",
+  "eliane-nevares",
+  "erika-nolan-phd-she-her-2",
+  "carly-noodelman-msw-she-her",
+  "losira-okelo-ma-she-her",
+  "gabrielle-otis-she-her",
+  "marina-pano",
+  "mina-popliger",
+  "paige-respitz-she",
+  "monique-riedel-she-her",
+  "mara"
+ ],
+ "categories": [
+  "ADJUNCT THERAPY",
+  "COUNSELLING",
+  "NEUROPSYCHOLOGICAL ASSESSMENTS",
+  "NUTRITION",
+  "PSYCHOTHERAPY",
+  "VOCATIONAL TESTING",
+  "administration"
+ ],
+ "profiles": [
+  {
+   "slug": "mara",
+   "name": "Mara Riff, PhD (She/Her)",
+   "title": "Clinical Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/OpenSpace-Clinic-25-scaled-e1609283732296.jpg",
+   "bio": "<p>As a clinical psychologist, Mara has been a member of the Order of Psychologists of Quebec since 2003, and a credentialed member of the National Register of Health Service Psychologists since 2013. Mara is a&nbsp;WPATH GEI SOC8 Certified Member &amp; Mentor.&nbsp;In private practice in Montreal since 2003, she currently works with adolescents and adults, treating both individuals and couples.<br><br></p><p>Mara’s clinical focus includes eating disorders, bereavement, &nbsp;and general insight-oriented therapy. She has a special interest in transgender health and working with clients who are exploring their gender and sexual identity. &nbsp;She offers a warm, supportive, and directive approach to help her clients meet their goals.</p>",
+   "card": {
+    "name": "Mara Riff, PhD (She/Her)",
+    "title": "Clinical Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/OpenSpace-Clinic-25-scaled-e1609283732296.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY",
+    "administration"
+   ]
+  },
+  {
+   "slug": "amanda",
+   "name": "Amanda Steinberg, PDt (She/Her)",
+   "title": "Professional Dietitian",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Amanda-Steinberg.jpg",
+   "bio": "<p>Working in private practice as a professional dietitian for over 29 years, and is a member of ODNQ in Quebec, CDO in Ontario and Diabetes Canada. Amanda’s practice focuses on children, adolescents, and adults seeking nutritional management for various conditions. As an Obesity Expert certified by the World Obesity Federation, her work focuses on personal one-on-one care, helping her clients explore dietary regimes that are easy, useful, and nutritious.<br>Amanda’s treatment focuses on the specific needs and lifestyle of each patient: A child that is not thriving, a mother that needs help losing weight, food allergies, pregnancy and lactation, eating disorders, obesity, poor food habits, specific disease states including cancer, cardiovascular, diabetes, hypertension, irritable bowel disease, or osteoporosis, as well as vegetarianism, sports nutrition, and supplementation.<br><br></p><h6><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://odnq.org/wp-content/uploads/2021/12/Code_ethique_deonto_CA-20200822-8.2.c_nvl_image.pdf\"><span style=\"color: rgb(37, 38, 43); font-weight: 700;\"><strong>Règlement intérieur code d’éthique et de déontologie des&nbsp;administrateurs</strong></span></a><br><br></h6><h6><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.legisquebec.gouv.qc.ca/fr/document/rc/C-26,%20r.%20102\"><span style=\"color: rgb(37, 38, 43); font-weight: 700;\"><strong>Règlement sur la procédure de conciliation et d’arbitrage des comptes des diététistes</strong></span></a></h6>",
+   "card": null,
+   "categories": [
+    "NUTRITION",
+    "administration"
+   ]
+  },
+  {
+   "slug": "nadia-anjachak-she-her",
+   "name": "Nadia Anjachak, PsyD (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/nadiaOpenspace.jpg",
+   "bio": "<p>Nadia, a licensed psychologist and member of the Order of Psychologists of Quebec, obtained her doctorate in Clinical Psychology from the University of Sherbrooke and a master’s in Counselling Psychology from McGill University.</p><p>She enjoys accompanying her clients on their journeys to overcome obstacles and achieve their personal goals. She prioritizes creating a warm, non-judgmental and collaborative therapeutic space to explore emotions, patterns, and needs.</p><p>Nadia’s clinical interests include perfectionism and anxiety disorders. She also supports individuals struggling with depression, stress, self-esteem issues, relational difficulties, and emotion regulation problems. Her approach is grounded in a humanistic perspective, thoughtfully integrating cognitive-behavioral tools and psychodynamic theories.</p><p>She offers in-person and virtual sessions to adults and, in English and French. She also welcomes clients from diverse communities and backgrounds.</p><p><br></p>",
+   "card": {
+    "name": "Nadia Anjachak, PsyD (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/nadiaOpenspace.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "lalage-bacon-m-s-w",
+   "name": "Lalage  Bacon,  MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Lalage-Bacon-scaled.jpg",
+   "bio": "<p>Lalage is a clinical Social Worker and a member of the OTSTCFQ. Since receiving her Masters of Social&nbsp;Work from McGill University in 2005, Lalage has been supporting clients in areas such as hospitals, CLSCs, and community organizations.</p><p style=\"text-align: left;\">In her clinical practice with adults, Lalage uses an&nbsp;integrative approach, focusing on the specific needs&nbsp;and goals of each individual. The support Lalage offers is aimed at helping those dealing with issues such&nbsp;as stress and anxiety, difficult health and life transitions, grief and loss, relationship and communication&nbsp;difficulties and more. She&nbsp;creates a safe, warm and compassionate space where individuals can feel comfortable to share their thoughts and feelings and begin working through the challenges that they are facing.&nbsp; Lalage provides her sessions virtually.</p>",
+   "card": {
+    "name": "Lalage  Bacon,  MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Lalage-Bacon-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "maria-bezman-ccc-she-her-2",
+   "name": "Maria Bezman, MACP (She/Her)",
+   "title": "Canadian Certified Counselor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Maria-B-31-scaled.jpg",
+   "bio": "<p>Maria is a Canadian Certified Counsellor (CCC) with a master’s degree in counselling psychology. She provides a supportive space for individuals navigating concerns such as stress, self-esteem, relationships, and life transitions.</p><p style=\"text-align: left;\">Maria takes a collaborative, client-centered approach, integrating compassion-focused interventions and principles from polyvagal theory to promote body awareness and self-understanding. She also incorporates mindfulness-based strategies and strengths-based approaches to help individuals develop coping tools, enhance self-reflection, and work toward personal growth.</p><p style=\"text-align: left;\">Her warm and non-judgmental style encourages clients to explore their experiences at their own pace. She is committed to fostering a respectful and supportive environment where individuals can gain insight, build resilience, and move toward meaningful life changes. She offers sessions in person and online.</p>",
+   "card": {
+    "name": "Maria Bezman, MACP (She/Her)",
+    "title": "Canadian Certified Counselor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Maria-B-31-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "stephani-bogue-kerr-msw-she-her",
+   "name": "Stephanie Bogue Kerr, PhD (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Stephanie-Bogue-Kerr1-scaled.jpg",
+   "bio": "<p>Dr. Stephanie Bogue Kerr (she/her), a licensed social worker, is an engaged clinician whose practice draws from diverse professional, academic and lived experiences to support her insight into life’s challenges, including anxiety, transitions, interpersonal relationships, body image, illness, and addiction.</p><p>Stephanie strives to bring openness, curiosity, and compassion to her work with adults and couples. She knows that life can be complicated and that our “stuff” is rarely isolated to one area of life. She will support you in making connections between these experiences, making them a little lighter to carry. She is interested in the relationship between the body and mental health, and uses both conventional and creative strategies to connect with these experiences.</p><p>Stephanie’s understanding of life experiences has been nourished through engagement with people who see the world differently. She has lived and worked across Canada, as well as in South Korea. She works comfortably in both English and French. She is currently completing the requirements for her psychotherapy permit, under the supervision of Dr Martha Chamodraka.</p><p>She sees life as a learning process and would be honoured to support you in your process.</p><p><br></p>",
+   "card": {
+    "name": "Stephanie Bogue Kerr, PhD (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Stephanie-Bogue-Kerr1-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "khan",
+   "name": "Khan Bouba-Dalambaye,  MA (He/Him)",
+   "title": "Counsellor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Khan FINAL Feb 2026.jpg",
+   "bio": "<p>Khan, a member of l’Ordre des Conseillers et Conseillères d’Orientation du Québec (OCCOQ), earned his Master’s Degree in Counselling Psychology from McGill University in 2010. With almost a decade of experience as a high school guidance counsellor and coach, a counselor at McGill University’s Wellness Hub, and a psychology instructor at the CEGEP level, Khan specializes in supporting teens and young adults. He has also worked extensively with Employee Assistance Programs, offering intake and crisis counseling, and has dedicated part of his practice to supporting Montreal’s Black and BIPOC communities. Khan’s clinical focus includes interpersonal relationships, bullying, self-esteem, motivation, general anxiety, and career and academic counseling. He emphasizes creating a safe and comfortable environment for his clients to establish a strong therapeutic relationship. Additionally, Khan is a mental health and DEI consultant, offering workshops, trainings, and consultations on providing appropriate care and support when working with the Black community.</p><p><br></p>",
+   "card": {
+    "name": "Khan Bouba-Dalambaye,  MA (He/Him)",
+    "title": "Counsellor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Khan FINAL Feb 2026.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "stephanie-boudreault",
+   "name": "Stephanie Boudreault, PsyD (She/Her) ",
+   "title": "Psychologist ",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Boudreault_Stephanie_photo.JPG",
+   "bio": "<p>Stephanie is a licensed psychologist and a member of the Ordre des psychologues du </p><p>Québec. She earned her Doctorate in Clinical Psychology from the Université de </p><p>Montréal. Her work is grounded in both humanistic and psychodynamic approaches, </p><p>with a strong emphasis on the therapeutic relationship. She believes that a trusting, </p><p>collaborative relationship can create a space for greater self-understanding and </p><p>meaningful change. Stephanie takes a warm, compassionate, and collaborative approach to therapy, while respecting each person’s unique needs, pace, and autonomy. She works with adults experiencing challenges related to eating disorders, body image, anxiety, depression, perfectionism, self-esteem, interpersonal relationships, and personality disorders. She offers both in-person and virtual therapy in English and French. </p>",
+   "card": {
+    "name": "Stephanie Boudreault, PsyD (She/Her) ",
+    "title": "Psychologist ",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Boudreault_Stephanie_photo.JPG"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "sarah-boyer",
+   "name": "Sarah Boyer, MA (She/her)",
+   "title": "Doctoral Candidate",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/S boyer.jpg",
+   "bio": "<p>Sarah employs a warm, collaborative, trauma-informed approach, encouraging clients to explore their experiences with curiosity and compassion. Her practice integrates humanistic, experiential, and somatic frameworks, acknowledging that wellbeing is influenced by relationships, identities, histories, and communities. Her approach is thoughtful, culturally responsive, and tailored for each individual.</p><p>Currently pursuing her PhD in Counselling Psychology at McGill, Sarah also holds an MA in Counselling Psychology from McGill and an MA in Religions and Cultures from Concordia. Her research concentrates on arts-based, culturally informed wellbeing programs with local artists.  </p><p>She has supported clients navigating stress, emotion regulation, relationship challenges, complex trauma, intergenerational trauma and chronic pain. She considers it a privilege to assist clients in feeling more grounded, connected, and aligned with their values. </p><p>She is supervised by Dr.Evelyne Charron Smith</p>",
+   "card": {
+    "name": "Sarah Boyer, MA (She/her)",
+    "title": "Doctoral Candidate",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/S boyer.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "arianna-carosella-msw",
+   "name": "Arianna Carosella,  MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07300-scaled.jpg",
+   "bio": "<p>Arianna Carosella is a clinical social worker who holds a Master’s degree in Social Work from McGill University. She is a member in good standing with the OTSTCFQ. She has ten years of experience providing support to teenagers, adults and seniors in public health care settings and community organizations.<br>Arianna offers supportive counseling to individuals facing concerns such as anxiety, depression, difficult life transitions, grief and loss. She utilizes a strength-based perspective and cognitive approaches to help her clients explore and better understand their unique experiences. She aims to provide a warm, safe and judgement free space, where she can assist you with establishing goals and developing coping strategies.</p><p style=\"text-align: left;\">&nbsp;</p>",
+   "card": {
+    "name": "Arianna Carosella,  MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07300-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "shari-chankowsky-she-her-2-malek",
+   "name": "Shari Chankowsky, MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/A48C70E6-061F-4429-8A48-1758F33261D8-scaled.jpg",
+   "bio": "<p>Shari is a licensed clinical social worker with 25 years of experience in the field. She spent the first part of her career working in the Families and Youth Department of CLSC Rene Cassin, followed by 9 years as a high school guidance counsellor, where she gained a deep understanding of the challenges facing adolescents and young adults. Shari completed her Masters of Social Work degree at Mcgill University and is a member of the OTSTCFQ.</p><p style=\"text-align: left;\">Shari works with a variety of clients ranging from early adolescence to late adulthood, supporting them as they navigate their current life challenges. She provides guidance around issues including, but not limited to, interpersonal relationships, life transitions, self esteem, anxiety and depression. Shari uses an integrative approach, with a focus on client strengths, helping to empower them in attaining their goals. Providing a warm, welcoming and safe environment in which a strong and collaborative relationship can develop with her clients is paramount.</p>",
+   "card": {
+    "name": "Shari Chankowsky, MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/A48C70E6-061F-4429-8A48-1758F33261D8-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "evelyne-charron-smith-phd-she-her",
+   "name": "Evelyne Charron Smith, PsyD/PhD (She/Her)",
+   "title": "Clinical Psychologist and Supervisor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/EVELYNE-SMITH-DSC06786-e1730656061128.jpg",
+   "bio": "<p>Evelyne is a bilingual licensed Psychologist with the Ordre des psychologues du Québec (OPQ).&nbsp; She has a PsyD/PhD in Clinical Psychology from UQAM and a Master’s degree in Counseling Psychology from McGill University.<br><br></p><p style=\"text-align: left;\">Evelyne has extensive clinical experience with children, adolescents, and young adults. She has completed clinical training in hospital, school, and private practice settings. Furthermore, she has been trained in Cognitive Behavioural Therapy (CBT) at the Allen Institute and in crisis intervention at the Suicide Prevention Centre of Montreal (formerly known as Suicide Action Montréal). Evelyne also worked at the RI-MUHC in Child Psychiatry at the Montreal Children’s Hospital&nbsp;for&nbsp;2&nbsp;years.<br><br></p><p style=\"text-align: left;\">Evelyne has been in private practice since 2018, and she currently works with adolescents and young adults (14-35 years old). Her expertise is in treating anxiety and depression, but she also has extensive experience treating other comorbid conditions (e.g. phobias, OCD, BPD, ADHD, among others). Furthermore, Evelyne is a clinical supervisor for PhD Psychologystudents. As a therapist and supervisor, her goal is to work collaboratively with her clients and students to meet their objectives and needs. Her priority is to help foster an empathic and supportive environment in&nbsp;which&nbsp;her&nbsp;clients&nbsp;and&nbsp;students&nbsp;feel&nbsp;safe&nbsp;and&nbsp;trusting.<br><br></p><p style=\"text-align: left;\"><span>NOT ACCEPTING NEW CLIENTS</span></p>",
+   "card": {
+    "name": "Evelyne Charron Smith, PsyD/PhD (She/Her)",
+    "title": "Clinical Psychologist and Supervisor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/EVELYNE-SMITH-DSC06786-e1730656061128.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "yanina-chukhovich",
+   "name": "Yanina Chukhovich, MSW (She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Yanina-Chukhovich-09-scaled-e1745437530678.jpg",
+   "bio": "<p>Yanina Chukhovich is a clinical social worker and psychotherapist who adapts to the needs of her clients, whether they are seeking practical strategies to alleviate their distress or a supportive space for self-exploration, and creating a more meaningful life. She believes that every person holds inner-wisdom that can bring them closer to these goals. Her approach draws on techniques from acceptance and commitment therapy (ACT), cognitive-behavioural therapy (CBT), internal family systems (IFS) and emotionally-focused therapy (EFT).</p><p style=\"text-align: left;\">Yanina has experience working with individuals who struggle with anxiety and panic attacks, OCD, perfectionism, relationship issues, difficult life transitions, and histories of violence. She holds a Master’s degree in Social Work from McGill University. For over 9 years, she has provided support to teens and adults in the public sector and at the community level. She is a full-time social worker at Dawson College, and deeply admires students and emerging adults who are overcoming various social, academic and professional pressures in their day-to-day life!</p>",
+   "card": {
+    "name": "Yanina Chukhovich, MSW (She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Yanina-Chukhovich-09-scaled-e1745437530678.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "rosemarie-cianci-pdt-she-her",
+   "name": "Rosemarie Cianci, PDt (She/Her)",
+   "title": "Professional Dietitian",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08615-scaled-e1716654441174.jpg",
+   "bio": "<p>Rosemarie is a registered dietitian and member of the Ordre des Diététistes-Nutritionnistes du Québec, Dietitians of Canada, and the Academy of Nutrition and Dietetics (United States). She completed her undergraduate degree in dietetics at McGill University and a Master of Science in clinical nutrition at New York University.</p><p>She is passionate about helping people have a healthy relationship with food. She also focuses on the patients’ specific needs: diabetes, digestive disorders, cardiovascular disease, food allergies and sensitivities, pregnancy, endocrine disorders, veganism, and more. She works with both children and adults, helping assure health at all stages of life. Her focus is on intuitive eating, gentle nutrition, and body respect. She works to make nutrition easy for her clients! Rosemarie works to support her patients with respect, and work collaboratively, by listening to their concerns and helping them make changes that can be sustained.</p><p><br></p>",
+   "card": {
+    "name": "Rosemarie Cianci, PDt (She/Her)",
+    "title": "Professional Dietitian",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08615-scaled-e1716654441174.jpg"
+   },
+   "categories": [
+    "NUTRITION"
+   ]
+  },
+  {
+   "slug": "isabelle-duguay",
+   "name": "Isabelle Duguay, MA (She/Her)",
+   "title": "Clinical Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/OpenSpace-Clinic-23-scaled-e1609260979129.jpg",
+   "bio": "<p><span style=\"color: rgb(86, 86, 86); font-size: 16px; font-weight: 400;\">For more than 20 years, Isabelle has been working as a psychologist with&nbsp;teens and adults struggling with anxiety, depression, addictions&nbsp;(drug, alcohol, food, gambling, shopping, etc.) as well as adjustment to life transitions of all sorts. Isabelle employs a pragmatic and empathic style to support her clients to attain their objectives and develop more effective communication skills to facilitate better interpersonal relationships.&nbsp;She has worked in diverse settings with diverse cultures and in 3 different countries. Sessions are&nbsp;offered in English, French or Spanish.</span></p>",
+   "card": {
+    "name": "Isabelle Duguay, MA (She/Her)",
+    "title": "Clinical Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/OpenSpace-Clinic-23-scaled-e1609260979129.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "katie-fagen",
+   "name": "Katie Fagen, MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Katie-Fagen-87-scaled-e1609259935702.jpg",
+   "bio": "<p>Katie is a licensed clinical social worker with over 20 years of experience working with individuals, couples, and families. She employs a blend of cognitive behavioral therapy and mindfulness techniques to empower individuals in developing coping strategies for various challenges, including anxiety disorders and depression.</p><p>At Open Space Clinic, Katie specializes in utilizing the Gottman method to assist couples in fostering healthier relationships and furnishing them with effective problem-solving tools for addressing both new and recurring issues.</p><p>With a focus on seniors, Katie brings extensive expertise in conducting psychosocial assessments for mandate homologations and tutorships, global evaluations for home safety, implementing resource plans, and providing caregiver support counseling. She has adeptly served seniors and their families across both public and private sectors, demonstrating proficiency in catering to high-risk and vulnerable clients, particularly those grappling with mental health conditions.</p><p><br></p>",
+   "card": {
+    "name": "Katie Fagen, MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Katie-Fagen-87-scaled-e1609259935702.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "genevieve-fauteux-mft-m-ed-she-her",
+   "name": "Genevieve  Fauteux MFT, MEd (She/Her)",
+   "title": "Couples and Family therapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08274-scaled.jpg",
+   "bio": "<p>Genevieve received a Master’s in Family Life Education from McGill University in 1998. She further developed her clinical expertise in pursuit of a three-year Post-graduate Degree in Marital and Family Therapy at the Argyle Institute of Human Relations in Montreal, which she completed in 2001.</p><p>As a therapist specializing in working with adults, adolescents, couples and families, Genevieve provides a safe, non-judgmental environment to explore thoughts and feelings. Her approach is personalized and considers the unique needs and individual goals of the people she works with. Using an eclectic approach with a combination of systemic, psychodynamic, attachment theory, and the latest cognitive behavioural tools, Genevieve will help develop a unique treatment plan adapted to a person’s specific needs and bring about the discovery of new ways to approach life and relationships.</p><p>Working collaboratively with clients, she aims to help overcome obstacles, build deeper connections and bring a greater sense of harmony in life.</p><p><br></p>",
+   "card": {
+    "name": "Genevieve  Fauteux MFT, MEd (She/Her)",
+    "title": "Couples and Family therapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08274-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "elyssa",
+   "name": "Elyssa Feldman, MA (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Elyssa-Feldman.jpg",
+   "bio": "<p>Elyssa is a psychologist who obtained her Masters in Counselling Psychology from McGill University in 2006 and is a member of both the OCCOQ and OPQ. Elyssa works with adolescents and adults and helps her clients cope with challenges related to anxiety, stress, depression, relationships, eating disorders, and other mental health issues.</p><p style=\"text-align: left;\">Elyssa uses a collaborative approach to create a safe and supportive space where clients are able to explore and address deeper issues. Elyssa helps clients identify&nbsp;and strengthen their abilities to make positive changes in their lives and guides them through this process.</p>",
+   "card": {
+    "name": "Elyssa Feldman, MA (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Elyssa-Feldman.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "laura-fontil-phd",
+   "name": "Laura Fontil, PhD (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07258-scaled.jpg",
+   "bio": "<p>Laura is a licensed psychologist and member of the Order of Psychologists of Quebec, specializing in supporting children, adolescents, and young adults. She has experience working in diverse settings in both the public and private sectors. Her approach is warm, collaborative, and strength-based, aiming to create a safe space for young people and their families to explore challenging emotions and navigate difficult moments in their lives. Laura uses an integrative approach rooted in&nbsp; cognitive-behavioural therapy, emotion-focused therapy, self-compassion, anti-oppressive, and trauma-informed care, while tailoring evidence-based practices to individual needs.</p><p style=\"text-align: left;\">Laura provides both therapy and assessment services and she supports individuals with anxiety, depression, selective-mutism, OCD, behavioural challenges, emotion regulation difficulties, ADHD, and learning difficulties.</p>",
+   "card": {
+    "name": "Laura Fontil, PhD (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07258-scaled.jpg"
+   },
+   "categories": [
+    "NEUROPSYCHOLOGICAL ASSESSMENTS",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "nate-fuks-phd-he-him",
+   "name": "Nate Fuks, PhD (He/Him)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Nate-23-scaled.jpg",
+   "bio": "<p>Dr. Nate Fuks, a licensed OPQ psychologist, earned his PhD in Counselling Psychology from McGill University in 2014. With a rich background in private practice and academia, Nate specializes in working with individuals, couples, and families. He has directed the Psychoeducational &amp; Counselling Clinic and the Virginia I. Douglas Centre for Clinical Psychology at McGill University, enhancing the training of future mental health professionals. Nate’s therapeutic approach is evidence-based, integrative, and collaborative, drawing from Psychodynamic, EFT, CBT, CPT, Mindfulness, Feminist, 2SLGBTQ+ Affirmative, IFS, ACT, and Trauma-Informed/Focused therapy. His expertise includes relationship issues, anxiety, depression, trauma, identity challenges (including 2SLGBTQ+, race, ethnicity, religion, and intersectionality), grief, life transitions, and self-esteem. He customizes his empathetic and genuine approach to meet each client’s unique needs, ensuring that the therapeutic process is client-centered.</p><p><br></p>",
+   "card": {
+    "name": "Nate Fuks, PhD (He/Him)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Nate-23-scaled.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "erika-gentile-phd-she-her",
+   "name": "Erika Gentile, PhD (She/Her)",
+   "title": "Neuropsychologist and Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Erika G Feb 2026 FINAL.jpg",
+   "bio": "<p>Erika earned her doctorate in Clinical Psychology with a specialization in Neuropsychology from McGill University. She completed training in psychotherapy and pediatric and adult neuropsychology at several MUHC sites, including the Montreal Neurological Institute, Montreal Children’s Hospital, Montreal General Hospital, Glen Site, and Allan Memorial Hospital.</p><p>Erika divides her clinical work between neuropsychological assessment and intervention, and psychotherapy. She conducts evaluations in English and French for individuals across the lifespan with cognitive difficulties, including neurodevelopmental (e.g., ADHD, learning disorders) and neurocognitive (e.g., dementia) disorders. Following assessments, she offers cognitive remediation to help clients develop practical strategies to support daily functioning. Erika also provides psychotherapy for adults with anxiety or mood disorders, with or without co-occurring medical conditions, using an integrative approach that adapts evidence-based methods to meet each individual’s needs.</p><p><br></p>",
+   "card": {
+    "name": "Erika Gentile, PhD (She/Her)",
+    "title": "Neuropsychologist and Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Erika G Feb 2026 FINAL.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "NEUROPSYCHOLOGICAL ASSESSMENTS",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "maude",
+   "name": "Maude Guilmette, PhD (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/010826Maude_Guilmette187.jpg",
+   "bio": "<p>Maude is a psychologist specialized in clinical, sports, and organizational psychology. She is a licensed member of the Order of Psychologists of Quebec and the State of Florida. With a focus on self-awareness and personal growth, she helps clients navigate challenges like anxiety, depression, self-esteem, performance, life transitions, relationships, parenthood, and work-life balance.</p><p style=\"text-align: left;\">Maude uses various therapeutic approaches, including cognitive-behavioral therapy (CBT), acceptance and commitment therapy (ACT), and neuropsychology, to help clients build resilience, improve self-confidence, and understand their mental, emotional, and physical well-being. Through dynamic, empathetic conversations, she helps clients explore how relationships, environment, and habits may contribute to stress. Whether you’re managing ongoing responsibilities or feeling the pressure to perform at your best, Maude’s approach is compassionate and respectful of your individual journey.</p><p style=\"text-align: left;\"></p>",
+   "card": {
+    "name": "Maude Guilmette, PhD (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/010826Maude_Guilmette187.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "linda-greenberg",
+   "name": "Linda Greenberg, MA (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/1linda.jpg",
+   "bio": "<p>Linda Greenberg is a licensed Psychologist with the Ordre des Psychologues du Québec and has extensive clinical experience in both the public and private sectors. She worked for many years in the outpatient Department of Child Psychiatry at the Jewish General Hospital, providing assessment and treatment to children, adolescents and families.</p><p>As a therapist, Linda works with children, adolescents, parents, couples and families, creating a warm, safe and supportive environment tailored to each client’s individual needs and goals. Her clinical experience includes working with a range of concerns, including grief, family conflict and challenging dynamics, and trauma. She also has extensive experience supporting couples and families navigating separation, divorce and blended-family dynamics.</p><p>Linda takes an eclectic, individualized approach, drawing from systemic, structural, psychodynamic and attachment-based theories, as well as cognitive behavioral and trauma-focused approaches. Together with her clients, she develops personalized treatment plans designed to build more adaptive coping strategies, strengthen relationships and promote greater emotional well-being.</p>",
+   "card": {
+    "name": "Linda Greenberg, MA (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/1linda.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "alannah-gibson",
+   "name": "Alannah Gibson, MA, co(She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/IMG_2991-scaled.jpg",
+   "bio": "<p><span style=\"color: rgb(0, 0, 0); font-size: 12pt;\">As a psychotherapist, Alannah works with adults experiencing various mental health concerns, including depression, anxiety, addiction, grief, life transitions, and interpersonal issues. She has a special interest in helping individuals navigate mood and anxiety disorders during pregnancy and the postpartum period, as well as supporting individuals who have experienced trauma, grief or loss related to pregnancy, parenthood and/or the perinatal journey.  </span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 12pt;\"> </span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 12pt;\">Alannah strives to create a therapeutic space where clients feel seen, heard and accepted. She offers a warm, supportive, and transparent approach, helping clients discover both their resilience and their potential. While therapy can involve difficult conversations, she also believes there is space for humour, using it thoughtfully to foster connection, perspective, and moments of lightness when appropriate. Alannah values collaboration and works at the client's pace to help them make sense of their feelings before taking empowered action toward their therapeutic goals. She works from an integrative approach, primarily drawing on CBT, Emotion-Focused, and </span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 12pt;\">Humanistic models. </span></p>",
+   "card": {
+    "name": "Alannah Gibson, MA, co(She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/IMG_2991-scaled.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY",
+    "VOCATIONAL TESTING"
+   ]
+  },
+  {
+   "slug": "kally-gicopoulos",
+   "name": "Kally Gicopoulos, MSW (She/Her)",
+   "title": "Licensed Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Kally-Gicopoulos-12-scaled-e1609260508267.jpg",
+   "bio": "<p>Kally is a Clinical Social worker with a Master’s degree from McGill University. Kally has extensive experience with individuals, groups and families facing adaptation to illness and end-of-life issues, loss and bereavement. Kally serves an English and bilingual clientele from young adulthood throughout the life span; assisting individuals and couples with depression, anxiety, and quality of interpersonal relationships.</p><p style=\"text-align: left;\">Her approach is holistic and her counselling techniques include Client Centered, CBT, Attachment informed approach as well as Gottman Method Couples Therapy. Kally provides a supportive and strength-based framework for collaboratively working with a client’s lived experiences.</p><p style=\"text-align: left;\">&nbsp;</p><p style=\"text-align: left;\">&nbsp;</p><p style=\"text-align: left;\">&nbsp;</p><p style=\"text-align: left;\">&nbsp;</p>",
+   "card": {
+    "name": "Kally Gicopoulos, MSW (She/Her)",
+    "title": "Licensed Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Kally-Gicopoulos-12-scaled-e1609260508267.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "julia-griffiths-ma-she-her",
+   "name": "Julia Griffiths, MA (She/Her)",
+   "title": "Counsellor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/A95DEC26-F81A-4822-90B4-319A8B87E9D2-scaled.jpg",
+   "bio": "<p>Julia Griffiths is a Canadian certified counsellor and creative arts therapist who welcomes adolescents and adults to her practice.</p><p style=\"text-align: left;\">Julia specializes in building our capacity to notice- notice how we treat ourselves, behave with habits that both do and do not serve us, and engage in relationship dynamics.</p><p style=\"text-align: left;\">Through a creative blend of attachment theory and trauma-informed mindfulness practices, clients can better understand the relationship between how stress, their nervous system, and their capacity to regulate emotions are interconnected and influence how they see themselves and their roles in relation with others.</p><p style=\"text-align: left;\">Julia’s fundamental aim is to generate, through experience, a healthy and sustainable relationship with who you are to yourself. Through compassionate inquiry, trust, and a deep care for our humanity, she offers a space that allows you to notice and feel your presence, and from that place of awareness, identify what’s needed to achieve your goals.</p>",
+   "card": {
+    "name": "Julia Griffiths, MA (She/Her)",
+    "title": "Counsellor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/A95DEC26-F81A-4822-90B4-319A8B87E9D2-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "madison-hersh",
+   "name": "Madison Hersh, MA (She/Her)",
+   "title": "Canadian Certified Counsellor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/headshot.jpg",
+   "bio": "<p>Madison works with young adults and adults who are navigating anxiety, self-esteem challenges, life transitions, relationship difficulties, and the emotional impact of chronic illness. She is a Canadian Certified Counsellor (CCC) and a member of the Ordre des conseillers et conseillères d’orientation du Québec (OCCOQ). Madison takes a warm, collaborative, and integrative approach, adapting the therapeutic process to each client’s unique needs, experiences, and goals. </p><p>She is dedicated to creating a welcoming and supportive environment where clients feel safe to explore their thoughts and emotions without judgement. Madison helps clients better understand themselves, build on their strengths, and work toward meaningful and realistic change. Her goal is to help clients feel heard, supported, and more like themselves again. </p>",
+   "card": {
+    "name": "Madison Hersh, MA (She/Her)",
+    "title": "Canadian Certified Counsellor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/headshot.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "caroline",
+   "name": "Caroline Hoppenheim, MSW, CFT (She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Caroline-7.jpg",
+   "bio": "<p>Caroline holds a Master of Social Work and a Master’s in Couple and Family Therapy, and brings over a decade of clinical experience to her practice. She works primarily with individuals, couples, and families, focusing on depression, self-growth, life transitions, challenging or complex relationships, and supporting clients within the LGBTQ+ community. Caroline uses a warm, collaborative, and evidence-based approach to help clients gain clarity, strengthen relationships, and create meaningful change.</p><p><br></p>",
+   "card": {
+    "name": "Caroline Hoppenheim, MSW, CFT (She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Caroline-7.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "margot-hovey",
+   "name": "Margot Hovey, Ph.D. (She/her) ",
+   "title": "Canadian Certified Counselor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Margot-FINAL.jpg",
+   "bio": "<p><span style=\"color: rgb(34, 34, 34); font-size: 12pt; font-weight: 400;\">Margot embraces Eldership in counselling seniors, caregivers, adults, couples, and families in transition. She weaves her expertise in facilitating inclusion – racial, cultural, age, sexual orientation and gender identity into clinical processes through Integral counselling. Her approach weaves mind, body, and spirit into healing through wholeness. </span></p><p><span style=\"color: rgb(34, 34, 34); font-size: 12pt; font-weight: 400;\">Margot’s clinical focus are adults experiencing anxiety, depression, stress, emotional regulation, eating disorders, and other mental health challenges and the impact to family systems (illness, death, relocation, diagnosis, infidelity, divorce, dementia, retirement). She cultivates a client-centred process. She draws from informed counselling modalities (psychodynamic, ACT, narrative therapy, gestalt … ). Margot belongs to the Canadian Counselling and Psychotherapy </span></p><p><span style=\"color: rgb(34, 34, 34); font-size: 12pt; font-weight: 400;\">association (CCC), College of Registered Psychotherapists of Ontario  (RP-Q), and Academy of Naturopath and Naturotherapists of Canada (NA) with a M.A. Counselling Psychology and Ph.D. Integral Studies. </span></p>",
+   "card": {
+    "name": "Margot Hovey, Ph.D. (She/her) ",
+    "title": "Canadian Certified Counselor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Margot-FINAL.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "miriam-kirmayer",
+   "name": "Miriam Kirmayer, PhD (She/Her)",
+   "title": "Clinical Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Miriam-Kirmayer.jpg",
+   "bio": "<p>Miriam works with children, teens, and adults struggling with anxiety, school and work-related stress, perfectionism, depression, low self-esteem, and relationship difficulties. She also enjoys working with couples to help them manage conflicts and parenting challenges, helping them improve their communication, intimacy, and satisfaction.<br></p><p style=\"text-align: left;\">Guided by a warm, collaborative, and practical approach, Miriam helps her clients navigate life transitions, achieve their personal and professional goals, and build stronger relationships with the people who matter most. She has worked and trained in diverse settings, including The Emotional Health CBT Clinic, Child Psychiatry at the Jewish General Hospital, and the Sex and Couple Therapy Service at the MUHC.</p>",
+   "card": {
+    "name": "Miriam Kirmayer, PhD (She/Her)",
+    "title": "Clinical Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Miriam-Kirmayer.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "darcie-largan",
+   "name": "Darcie Largan, MSW (She/Her)",
+   "title": "Social Worker, Couple and Family Therapist, and Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC09205.jpg",
+   "bio": "<p>Darcie Largan is a psychotherapist, couples and family therapist, and social worker licensed with the OPQ and the OTSTCFQ. She holds two master’s degrees from McGill University in social work (MSW), and in couple and family therapy.</p><p style=\"text-align: left;\">Darcie works from a systemic lens to support individuals, couples and families to better understand and cope with their challenges. She uses a strengths-based approach to explore and better understand the unique experiences of her clients.</p><p style=\"text-align: left;\">Darcie is experienced in working with clients across the life cycle who are confronting mental health challenges including depression, anxiety, suicidality, self-harm, and emotional regulation difficulties. Darcie strives to support her clients with validation and empowerment to overcome their challenges and to develop new coping strategies and perspectives.</p><p style=\"text-align: left;\"></p>",
+   "card": {
+    "name": "Darcie Largan, MSW (She/Her)",
+    "title": "Social Worker, Couple and Family Therapist, and Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC09205.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "beatrice-letellier",
+   "name": "Béatrice Le Tellier, LLB, JD, BA (They/Them)",
+   "title": "Doctoral Candidate",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/beartrice Le Tellier.jpg",
+   "bio": "<p>Beatrice is a doctoral student in clinical psychology at UQAM who offers a warm, collaborative, and nonjudgmental space where you can feel heard, understood, and supported. Whether you are struggling with anxiety, low mood, attention difficulties, overwhelming emotions, or simply feeling stuck, Beatrice works with you to better understand what you are experiencing and identify meaningful steps toward change.</p><p>Beatrice has experience working with children, adolescents, and adults with a range of concerns, including ADHD, learning difficulties, anxiety, obsessive-compulsive disorder (OCD), depression, and bipolar disorder. Their approach is individualized and primarily grounded in evidence-based cognitive-behavioural therapy (CBT), with psychodynamic perspectives incorporated when helpful. Rather than taking a one-size-fits-all approach, Beatrice works collaboratively with each client to develop therapy that fits their needs, goals, and circumstances.</p><p>Building a trusting therapeutic relationship is central to Beatrice's work. They strive to create a compassionate and affirming environment where clients can speak openly about their experiences without fear of judgment. Beatrice welcomes clients of diverse backgrounds and identities, including LGBTQIA2S+ clients and those exploring their gender or sexuality.</p><p>Beatrice is supervised by Dr. Laura Fontil and Dr. Mara Riff.</p>",
+   "card": {
+    "name": "Béatrice Le Tellier, LLB, JD, BA (They/Them)",
+    "title": "Doctoral Candidate",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/beartrice Le Tellier.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "shira-levitt-msw",
+   "name": "Shira Levitt, MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC09462-scaled.jpg",
+   "bio": "<p>As a licensed Social Worker, Shira has passionately worked with teenagers, adolescents and young adults for over 10 years.&nbsp;Her main focus has been supporting her clients with issues such as, but not limited to, anxiety, social skill building, navigating friendships, emotion regulation, low self-esteem and exploring life changes. &nbsp;She has proven to prioritize creating an empathetic, empowering, and non-judgmental environment in order for her clients to feel safe, heard and understood.</p><p>Shira has a Masters of Social Work degree from Wurzweiler University in New York and is a member of L’Ordre des travailleurs sociaux et des thérapeutes conjugaux et familiaux du Québec.&nbsp;She is a Person-Centered therapist who uses a strength based approach. She focuses on each individual differently and uses their own unique abilities in order to achieve success.&nbsp;&nbsp;This very inspiring journey has motivated Shira’s interest to work towards strengthening one’s confidence and resiliency in order to feel better adjusted in one’s own life.</p><p><br></p>",
+   "card": {
+    "name": "Shira Levitt, MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC09462-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "lew-lewis-m-ed",
+   "name": "Lew Lewis, MEd (He/Him)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/lew-photo-e1614783665625.png",
+   "bio": "<p><span style=\"color: rgb(86, 86, 86); font-size: 16px; font-weight: 400;\">Lew is a psychologist with a Master’s Degree in Counselling Psychology from McGill University and is a member of the Order of Psychologists of Quebec. Having held the position of Director of Student Services at the EMSB for 20 years, Lew has furthered his training in such areas as cognitive-behavioral therapy, short-term psychotherapy, solution-focussed brief therapy, and mindfulness-based stress reduction.</span><br><span style=\"color: rgb(86, 86, 86); font-size: 16px; font-weight: 400;\">Lew works in a very warm, empathetic and collaborative manner, and being eclectic in his therapeutic orientation, he will often include humanistic/existential, cognitive-behavioral, and psychodynamic approaches with a view to best meeting the needs of his clients.</span><br><span style=\"color: rgb(86, 86, 86); font-size: 16px; font-weight: 400;\">The primary focus of Lew’s professional practice with older adolescents and adults includes client challenges related to anxiety, depression, self-esteem, interpersonal relationships, grief, perfectionism, decision-making, life transitions, workplace issues, and stress management.</span></p>",
+   "card": {
+    "name": "Lew Lewis, MEd (He/Him)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/lew-photo-e1614783665625.png"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "maria-rosariolopez-phd",
+   "name": "Maria Rosario Lopez, PhD (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08841-scaled.jpg",
+   "bio": "<p>Dr. Maria Rosario Lopez, a licensed OPQ psychologist, is a passionate clinician with over 20 years of experience creating safe and supportive spaces for healing. She works with adults facing a variety of life challenges, including: Anxiety, life crises, developmental transitions, personal and work relationship conflicts.</p><p style=\"text-align: left;\">Maria Rosario’s approach centers on empowering clients towards self-acceptance and a deeper understanding of themselves. Through therapy, you’ll explore your strengths, develop healthy coping mechanisms, and cultivate a more integrated sense of self. This journey of self-discovery will help you embrace both your strengths and vulnerabilities to reach your full potential.</p><p style=\"text-align: left;\">She has extensive experience working with a diverse clientele from around the world. She recognizes the unique challenges faced by individuals from different backgrounds and cultures. Her sessions are available in English, French, or Spanish, allowing you to feel comfortable and understood throughout the therapeutic process.&nbsp; If you’re ready to embark on a transformative journey of self-discovery and healing let Dr. María Rosario Lopez guide you on your journey to Wholeness.</p>",
+   "card": {
+    "name": "Maria Rosario Lopez, PhD (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC08841-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "verity-ly-msw-she-her",
+   "name": "Verity Ly, MSc(A) CFT, MSW (She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Openspace_verity_0916-scaled.jpg",
+   "bio": "<p>As a psychotherapist, couple and family therapist, and social worker, Verity strives to provide a therapeutic space where clients can nurture a deeper connection with themselves, fostering self-awareness and facilitating meaningful change. She particularly appreciates exploring themes related to mental health, relationship difficulties and trauma, family issues, self-concept and self-esteem, emotional self-regulation, stress management, and the specific realities faced by ethnocultural minorities.<br><br>Verity’s clinical posture is grounded in humanistic, attachment-based, and systemic perspectives. Her integrative approach draws from Emotionally Focused Therapy, Acceptance and Commitment Therapy, psychodynamic concepts, and trauma-informed frameworks. With master’s degrees in Couple and Family Therapy and Social Work from McGill University, she is accredited by the OTSTCFQ and the OPQ. Verity welcomes adult clients seeking support, whether individually or as part of a relational system, including romantic, familial, and other significant relationships.</p><p><br></p>",
+   "card": {
+    "name": "Verity Ly, MSc(A) CFT, MSW (She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Openspace_verity_0916-scaled.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "tamara-malinoff",
+   "name": "Tamara Malinoff, PsEd (She/Her)",
+   "title": "Psychoeducator",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Tamara-M-9-scaled.jpg",
+   "bio": "<p>Tamara is a licensed psychoeducator and a member in good standing with the Ordre des psychoéducateurs et psychoéducatrices du Québec (OPPQ). She is currently qualifying for her psychotherapy permit with the OPQ as a psychotherapy intern practicing under supervision. She holds graduate diplomas in Mental Health and Youth Work, as well as a graduate certificate in Psychoeducation.</p><p>Her therapeutic approach is grounded in systemic and cognitive-behavioural therapy (CBT) perspectives. She works collaboratively with clients to better understand their experiences, identify patterns that may be contributing to distress, and develop practical strategies that support meaningful change.</p><p>Tamara’s clinical background includes frontline experience in community settings, including CLSCs and schools, as well as hospital settings. She supports individuals and couples experiencing anxiety, depression, emotional or relational difficulties, social or adjustment-related challenges, and those navigating life transitions or difficult moments.</p><p>Her style is warm, compassionate, and respectful. Tamara strives to create a trusting therapeutic space where clients feel heard, supported, and empowered to take steps toward growth and well-being.</p><p><br></p>",
+   "card": {
+    "name": "Tamara Malinoff, PsEd (She/Her)",
+    "title": "Psychoeducator",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Tamara-M-9-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "julia-mashaal-msw-she-her",
+   "name": "Julia Mashaal, MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Julia-Mashaal1-scaled.jpg",
+   "bio": "<p>Julia is a Clinical Social Worker who provides services to individuals struggling with symptoms of depression and anxiety, emotional regulation difficulties, major life transitions, relational challenges, low self-esteem, grief, isolation, and loneliness. Julia strives to create a safe and supportive environment in which her clients feel comfortable sharing their thoughts and feelings, as well as beginning to work toward overcoming challenges and achieving their goals.</p><p>Julia received her Master of Social Work degree from Columbia University in New York City and her undergraduate degree in Psychology and Sociology from Queen’s University in Kingston, ON.</p><p>Julia was a licensed social worker for over five years at the Fifth Avenue Counselling Center in NYC, where she also served as the Clinical Coordinator. Upon returning to her hometown of Montreal, she worked as a Clinical Social Worker in the Mood and Anxiety and Emergency Room Follow-Up Services in outpatient psychiatry at the Jewish General Hospital.</p><p>Julia is a member of the Order of Social Workers, Family, and Marriage Therapists of Quebec.</p><p><br></p>",
+   "card": {
+    "name": "Julia Mashaal, MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Julia-Mashaal1-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "kathleen",
+   "name": "Kathleen McMeekin, Ac (She/Her)",
+   "title": "Acupuncturist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/openspace-kathleen-pic-e1679082411702.jpg",
+   "bio": "<p>Kathleen practices traditional Chinese acupuncture, in combination with trigger points and neuro-meridian integrative acupuncture, to help her clients restore their physical and psychological wellbeing. She sees patients of all ages for a wide range of health conditions including motility and muscular issues, chronic pain, migraines, fatigue, anxiety, depression, sleep disorders, digestive issues, hormonal disorders and various immune or inflammatory conditions.</p><p>Kathleen provides a warm, calm, and healing environment. Each client receives an individualized evaluation and care to ensure the most appropriate treatment is provided, through a mix of traditional approaches and current medical advances.</p><p>She is a member of the Order of Quebec Acupuncturists and the Association of Quebec Acupuncturists.</p><p><br></p>",
+   "card": {
+    "name": "Kathleen McMeekin, Ac (She/Her)",
+    "title": "Acupuncturist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/openspace-kathleen-pic-e1679082411702.jpg"
+   },
+   "categories": [
+    "ADJUNCT THERAPY"
+   ]
+  },
+  {
+   "slug": "julia-mignelli-she-her-2",
+   "name": "Julia Mignell, MEd (She/Her)",
+   "title": "Orientation counselor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Julia-M-42-scaled.jpg",
+   "bio": "<p>Julia is an orientation counsellor with the Order of Orientation Counsellors of Quebec (OCCOQ) and a registered psychotherapist (qualifying) with the College of Registered Psychotherapists of Ontario (CRPO). She has a master’s degree in counselling psychology from the University of Toronto. Julia takes a humanistic, collaborative, and trauma-informed approach to therapy that honours each client’s pace and readiness.</p><p>Julia supports individuals navigating anxiety, depression, grief, relational difficulties, and life transitions. She integrates elements of acceptance and commitment therapy (ACT), emotion-focused therapy (EFT), and person-centered principles to tailor each session to clients’ needs. Julia’s goal is to bring warm curiosity, humility, and attunement to cultivate a safe, inclusive space that echoes a client’s reality and unfolding self. She admires the work and courage it takes individuals to move toward a life guided by meaning and their deepest values</p>",
+   "card": {
+    "name": "Julia Mignell, MEd (She/Her)",
+    "title": "Orientation counselor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Julia-M-42-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "vanessa-moman",
+   "name": "Vanessa Moman, MA, co (She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC00737-scaled.jpg",
+   "bio": "<p>As a licensed guidance counsellor and psychotherapist, Vanessa works with adults (18+) experiencing various mental health difficulties such as anxiety, stress, depression, grief, panic attacks, and interpersonal issues.</p><p>Vanessa aims to provide a collaborative and non-judgmental space where clients are welcomed at all stages of their journey. She places an emphasis on fostering a strong therapeutic relationship, valuing compassion, empathy and warmth in her practice; empowering clients to discover their potential and achieve their therapeutic goals. Vanessa works from an integrative approach, primarily based in CBT, Emotion Focused, and Acceptance and Commitment therapy models.</p><p><br></p>",
+   "card": {
+    "name": "Vanessa Moman, MA, co (She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC00737-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "andrew-murchison-bsw-he-him",
+   "name": "Andrew Murchison, MSW (He/Him)",
+   "title": "Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/andrew-1-scaled-e1763666530112.jpg",
+   "bio": "<p>I am a Social Worker currently training to obtain my psychotherapy permit with a systemic approach. Over the past decade, I’ve worked in crisis, school, community, and CLSC settings across Montreal. My practice is grounded in empathy, collaboration, and the belief that everyone is capable of meaningful change. I work with individuals facing anxiety, depression, and challenging life transitions.</p><p>My decision to pursue psychotherapy training stems from a deep curiosity about how relational patterns and family systems influence emotional well-being. By exploring these dynamics, my goal is to help clients develop greater differentiation, emotional balance, and healthier relationships. When working with me, you can expect a non-judgmental space where you feel heard, supported, and empowered as we collaboratively work toward your goals for a more fulfilling life.</p><p><br></p>",
+   "card": {
+    "name": "Andrew Murchison, MSW (He/Him)",
+    "title": "Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/andrew-1-scaled-e1763666530112.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "eliane-nevares",
+   "name": "Eliane Nevares, MSW (She/Her)",
+   "title": "Registered Social Worker (BC and ON)",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC00179-scaled.jpg",
+   "bio": "<p><span>Eliane holds a Master of Social Work from McGill University and is registered with the BC College of Social Workers and the Ontario College of Social Workers and Social Service Workers.&nbsp;<br></span></p><p><span>Eliane supports individuals facing various challenges including eating disorders and body image issues, trauma and PTSD, anxiety disorders including OCD, and depression. She also assists with navigating life transitions, interpersonal relationships, and grief.<br></span></p><p><span>With formal training in a number of different therapeutic modalities such as Eye Movement Desensitization and Reprocessing (EMDR), Somatic Experiencing (SE), Dialectical Behaviour Therapy (DBT), Cognitive Behavioural Therapy (CBT), and Motivational Interviewing (MI), Eliane brings a variety of approaches to her work to best suit the needs and wants of each client.&nbsp;<br></span></p><p><span>Eliane’s approach is warm, welcoming, and deeply personal. She is here to guide you through your own journey, providing the support and tools you need to thrive. Eliane’s mission is to understand you within your unique environment, moving beyond symptoms to foster deep self-exploration and long-term growth.&nbsp;</span></p><p><br></p>",
+   "card": {
+    "name": "Eliane Nevares, MSW (She/Her)",
+    "title": "Registered Social Worker (BC and ON)",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC00179-scaled.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "erika-nolan-phd-she-her-2",
+   "name": "Erika Nolan, PhD (She/Her)",
+   "title": "Neuropsychologist and Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Erika-N-FINALSept 2026.jpg",
+   "bio": "<p>Erika obtained her doctorate in Clinical Psychology with a specialization in Neuropsychology from McGill University. Her clinical training includes extensive experience in psychotherapy and adult and pediatric neuropsychology at the Montreal Children Hospital, Montreal General Hospital, Allan Memorial Institute, and the Neuro.<br><br></p><p>Erika currently offers comprehensive neuropsychological assessments, in English and French, for children, adolescents, adults and older adults experiencing a wide range of cognitive difficulties. Her expertise includes the evaluation of neurodevelopmental disorders (e.g., ADHD, ASD), neurocognitive disorders (e.g., dementia) and the impact of neurological conditions (e.g., TBI). She also offers cognitive remediation, equipping clients with personalized tools and strategies to optimize daily functioning.<br><br></p><p>Recognized for her collaborative and client-centered approach, Erika provides individualized assessments and interventions that help clients better understand their cognitive profile while fostering improved well-being.</p>",
+   "card": {
+    "name": "Erika Nolan, PhD (She/Her)",
+    "title": "Neuropsychologist and Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/Erika-N-FINALSept 2026.jpg"
+   },
+   "categories": [
+    "COUNSELLING",
+    "NEUROPSYCHOLOGICAL ASSESSMENTS",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "carly-noodelman-msw-she-her",
+   "name": " Carly Noodelman, MSW (She/Her)",
+   "title": "Clinical Social Worker",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/CARLY-NOODELMAN-DSC06565-e1730655635569.jpg",
+   "bio": "<p>Carly obtained her Masters of Social Work from McGill University, and is a member of the Professional Order of Social Workers, Family, and Marriage Therapists of Quebec. She has extensive experience in the Health and Social Service network, including an expertise in behaviour modification, crisis intervention and risk assessment. Carly works with individuals of all ages, as well as couples and families, to navigate issues such as anxiety, self-esteem, postpartum struggles, parenting, couple difficulties, and work-life balance.<br><br></p><p>Carly thrives on creating a positive rapport in order to provide you with a safe space to talk about personal struggles, without feeling judged. Her approach is based on compassion and empowerment, while cultivating insight and self-awareness. Her interventions are strength based, while taking into account prior lived experiences or traumas. Her focus is to provide you with an outlet and the tools to help you achieve your personal goals in a healthy way.</p>",
+   "card": {
+    "name": " Carly Noodelman, MSW (She/Her)",
+    "title": "Clinical Social Worker",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/CARLY-NOODELMAN-DSC06565-e1730655635569.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "losira-okelo-ma-she-her",
+   "name": " Losira Okelo, MA (She/Her)",
+   "title": "Equine Specialist in Mental Health and Learning",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/horse.jpg",
+   "bio": "<p>Equine Assisted Learning sessions (60 mins) help individuals dealing with: Anxiety | Stress | Grief | Sadness | Depression | Worry | Changes in a relationship or work situation | Low self-esteem. The activities are non-riding. No horse experience is needed. Our locations are calm and kind, surrounded by beautiful nature. Losira is a certified Equine Specialist in Mental Health and Learning by PATH International (Professional Association of Therapeutic Horsemanship.) She is currently studying Equusoma® Somatic Experiencing®; helping humans and horses naturally move through stress and survival responses. Losira has a Master’s degree in Adult Education from Teachers College, Columbia University. For frequently asked questions visit <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://bocheval.com/faq/\"><span style=\"color: rgb(37, 38, 43);\">https://bocheval.com/faq/</span></a></p>",
+   "card": {
+    "name": " Losira Okelo, MA (She/Her)",
+    "title": "Equine Specialist in Mental Health and Learning",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/horse.jpg"
+   },
+   "categories": [
+    "ADJUNCT THERAPY"
+   ]
+  },
+  {
+   "slug": "gabrielle-otis-she-her",
+   "name": " Gabrielle Otis, MEd (She/Her)",
+   "title": "Orientation counselor",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/gabby.jpg",
+   "bio": "<p>Gabrielle is an orientation counselor with the Order of Orientation Counselors of Quebec. She has a Master's degree in Counseling Psychology from the University of Ottawa. She prefers to take a holistic approach to sessions, focusing on providing a human experience for her clients. Gabrielle offers support in matters of emotional regulation, self-esteem, setting boundaries, anxiety, and loneliness and has special interest in serving the Black and racialized communities.</p><p>She pulls from eclectic, emotionally-sensitive and down-to-earth approaches, including acceptance and commitment therapy (ACT) and mentalization to offer a bespoke experience to each and every client. Gabrielle’s goal is to offer them a sensitive ear, some light education, collaboration and support on their self-exploration goals and most importantly, a strong clinical relationship. All in all, she strives to create a warm and welcoming space where there it is safe to untangle thoughts and emotions.</p>",
+   "card": {
+    "name": " Gabrielle Otis, MEd (She/Her)",
+    "title": "Orientation counselor",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/gabby.jpg"
+   },
+   "categories": [
+    "COUNSELLING"
+   ]
+  },
+  {
+   "slug": "marina-pano",
+   "name": "Marina Pano, BSc, DO",
+   "title": "Osteopath/Athletic Life Coach",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/IMG_6536_8394045.jpg",
+   "bio": "<p>Marina has been a wellness practitioner for close to twenty years. Her primary focus is working with professional athletes in the NHL and MLS, specializing in the biomechanics of hockey and soccer. She holds a Bachelor of Science degree with a specialization in Athletic Therapy from Concordia University. She is also certified in Naturopathy, Active Release Technique (a patented soft tissue technique that treats muscles, tendons, ligaments, fascia, and nerves), and Osteopathy (under the mentoring of world renowned Guy Voyer, DO, at the Sutherland Academy as well as at Académie d’ostéopathie de Montréal).<br>Marina utilizes an integrative approach to wellness. She incorporates biomechanics, prevention and treatment of injuries as well as the body-mind connection, using her training as a life coach to augment her practice. Clients are seen for hormonal, digestive, musculoskeletal, and circulatory issues as well as guiding professional athletes beyond their professional careers through retirement.</p>",
+   "card": {
+    "name": "Marina Pano, BSc, DO",
+    "title": "Osteopath/Athletic Life Coach",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/IMG_6536_8394045.jpg"
+   },
+   "categories": [
+    "ADJUNCT THERAPY"
+   ]
+  },
+  {
+   "slug": "mina-popliger",
+   "name": "Mina Popliger, PhD (She/Her)",
+   "title": "Psychologist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07057-scaled.jpg",
+   "bio": "<p>Mina received her PhD from McGill University in the School and Applied Child Psychology program and has been a member of the OPQ since 2011. Mina has worked in various settings, including schools and non-profit organizations. As such, she is acutely aware of how multiculturalism impacts daily functioning and therapeutic outcomes. She also has extensive knowledge of school related challenges for children of all ages and their families.<br><br></p><p>Mina works with children, adolescents and young adults who face personal, familial and related social stressors. She supports individuals and their parents with behaviour problems, and social and emotional difficulties (i.e., ADHD, anxiety, depression). Mina’s approach allows her to offer a safe space for clients to address challenges, set treatment goals, and guide them to reach their full potential. Therapy and assessment services offered.</p>",
+   "card": {
+    "name": "Mina Popliger, PhD (She/Her)",
+    "title": "Psychologist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/DSC07057-scaled.jpg"
+   },
+   "categories": [
+    "NEUROPSYCHOLOGICAL ASSESSMENTS",
+    "PSYCHOTHERAPY"
+   ]
+  },
+  {
+   "slug": "paige-respitz-she",
+   "name": "Paige Respitz, Social Media Manager",
+   "title": "Social Media Manager",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/paige headshot.jpg",
+   "bio": "<p><span style=\"color: rgb(0, 0, 0); font-size: 14px; font-weight: 400;\">Paige holds a Bachelor’s degree in Psychology from McGill University and is currently pursuing a Bachelor of Social Work at McGill, with the goal of becoming a social worker. She also has a strong interest in social media and enjoys exploring how it can be used creatively to give people an outlet to express themselves, connect with others, and feel heard. She is passionate about supporting others and creating spaces where people feel comfortable being themselves!&nbsp;</span></p>",
+   "card": {
+    "name": "Paige Respitz, Social Media Manager",
+    "title": "Social Media Manager",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/70aa3dfc-a0a4-4491-9af3-d954d1de86ab/paige headshot.jpg"
+   },
+   "categories": [
+    "administration"
+   ]
+  },
+  {
+   "slug": "monique-riedel-she-her",
+   "name": "Monique Riedel, MSc(A), MA (She/Her)",
+   "title": "Psychotherapist",
+   "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Monriedel-e1732383226659.jpg",
+   "bio": "<p><span style=\"color: rgb(0, 0, 0); font-size: 12pt; font-weight: 400;\">Monique is a psychotherapist who obtained her Masters in Counselling Psychology from McGill University. She is a member of the OCCOQ and has her psychotherapy permit from the OPQ. Monique works with adults who are looking to make positive changes in their lives by developing their strengths and devising new strategies to deal with recurring problems. She works most often with clients on the treatment of anxiety, depression, relationship issues and difficulties related to self-esteem. </span></p><p><span style=\"color: rgb(0, 0, 0); font-size: 12pt; font-weight: 400;\">Monique draws on evidence-based techniques from cognitive-behavioural, emotion-focused and acceptance &amp; commitment therapies, and will collaborate with her clients to find the best methods to address their concerns and build new ways of approaching them.  Keeping up-to-date with research on best practices in psychotherapy is a priority for her.  </span></p>",
+   "card": {
+    "name": "Monique Riedel, MSc(A), MA (She/Her)",
+    "title": "Psychotherapist",
+    "image": "https://pub-27d042c88a3340cd81208deccdf9c0f4.r2.dev/tenants/00000000-0000-0000-0000-000000000000/folders/66e79af5-4260-4448-83af-8b2f71675a4b/Monriedel-e1732383226659.jpg"
+   },
+   "categories": [
+    "PSYCHOTHERAPY"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,31 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  min-height: 100vh;
+  padding: 32px 16px;
+  background: #fff;
+}
+@media (min-width: $tw-lg) { .page { flex-direction: row; gap: 96px; } }
+.left { display: flex; flex-direction: column; gap: 8px; }
+.brand { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; font-size: 18px; font-weight: 600; color: #000; }
+.title { font-size: 48px; line-height: 1.2; font-weight: 700; color: #000; }
+@media (min-width: $tw-md) { .title { font-size: 60px; } }
+.text { font-size: 16px; color: #000; }
+.actions { display: flex; justify-content: center; margin-top: 28px; }
+.btn {
+  height: 50px;
+  padding-inline: 20px;
+  font-size: 16px;
+  color: #000;
+  background: #fff;
+  border: 1px solid #000;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+.btn:hover { background: #f3f4f6; }
+.right { width: 100%; max-width: 494px; }
+.image { width: 100%; aspect-ratio: 494 / 546; object-fit: cover; border-radius: 12px; }

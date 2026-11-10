@@ -1,0 +1,16 @@
+/* mx-auto my-4 */
+.wrap { margin: 16px auto; }
+/* grid lg:overflow-hidden xl:h-200 grid-cols-1 xl:grid-cols-2 */
+.grid { display: grid; grid-template-columns: 1fr; }
+@media (min-width: $tw-lg) { .grid { overflow: hidden; } }
+@media (min-width: $tw-xl) { .grid { grid-template-columns: 1fr 1fr; height: 800px; } }
+.photo { width: 100%; object-fit: cover; }
+@media (min-width: $tw-xl) { .photo { height: 100%; } }
+/* bg-Mystic flex h-auto flex-col justify-start gap-4 px-6 py-10 sm:px-10 md:py-16 lg:min-h-screen */
+.panel { display: flex; flex-direction: column; justify-content: flex-start; gap: 16px; padding: 40px 24px; }
+@media (min-width: $tw-sm) { .panel { padding-inline: 40px; } }
+@media (min-width: $tw-md) { .panel { padding-block: 64px; } }
+@media (min-width: $tw-lg) { .panel { min-height: 100vh; } }
+.text { max-width: 700px; }
+.role { color: #307377; }
+.bio { margin-top: 16px; }

@@ -1,0 +1,16 @@
+<svg width="30" height="30" viewBox="0 0 30 30" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="30" height="30" rx="2" fill="white"/>
+<g clip-path="url(#clip0_93_1832)">
+<mask id="mask0_93_1832" style="mask-type:luminance" maskUnits="userSpaceOnUse" x="9" y="9" width="12" height="12">
+<path d="M9 9H21V21H9V9Z" fill="white"/>
+</mask>
+<g mask="url(#mask0_93_1832)">
+<path d="M18.45 9.5625H20.2903L16.2703 14.1688L21 20.4379H17.2971L14.3949 16.6365L11.0777 20.4379H9.23571L13.5351 15.5094L9 9.56336H12.7971L15.4166 13.0374L18.45 9.5625ZM17.8029 19.3339H18.8229L12.24 10.6091H11.1463L17.8029 19.3339Z" fill="#0E2C2E"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_93_1832">
+<rect width="12" height="12" fill="white" transform="translate(9 9)"/>
+</clipPath>
+</defs>
+</svg>

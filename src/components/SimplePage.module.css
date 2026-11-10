@@ -1,0 +1,11 @@
+.wrap { max-width: 1200px; min-height: 60vh; margin-inline: auto; padding: 32px 16px; }
+@media (min-width: $tw-md) { .wrap { padding: 48px 32px; } }
+
+/* font-poppins font-bold text-3xl md:text-4xl xl:text-6xl mb-8 text-primary */
+.title { margin-bottom: 32px; font-family: var(--font-poppins), sans-serif; font-weight: 700; font-size: 30px; line-height: 36px; color: var(--color-primary); }
+@media (min-width: $tw-md) { .title { font-size: 36px; line-height: 40px; } }
+@media (min-width: $tw-xl) { .title { font-size: 60px; line-height: 1; } }
+
+/* Tailwind typography "prose max-w-none text-slate-700" */
+/* "prose" without the typography plugin: plain text in text-slate-700 */
+.prose { color: #314158; }

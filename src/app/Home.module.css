@@ -1,0 +1,130 @@
+/* Divider: border-primary/30 my-12 max-w-[1500px] mx-auto */
+.divider {
+  max-width: var(--container);
+  margin: 48px auto;
+  border: 0;
+  border-top: 1px solid rgba(14, 44, 46, 0.3);
+}
+
+/* bg-Peach mx-auto py-8 md:py-16 */
+.wellbeing { padding-block: 32px; }
+@media (min-width: $tw-md) { .wellbeing { padding-block: 64px; } }
+
+/* bg-Mystic px-4 py-4 md:px-8 md:py-8 */
+.mystic { padding: 16px; }
+@media (min-width: $tw-md) { .mystic { padding: 32px; } }
+
+/* "The openspace concept" — pt-10 text-center, leading-[120%] */
+.conceptTitle { padding-top: 40px; text-align: center; }
+
+/* relative mx-auto flex max-w-[1500px] flex-col items-center px-4 py-8 md:px-8 md:py-16 */
+.founders {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding: 32px 16px;
+}
+@media (min-width: $tw-md) { .founders { padding: 64px 32px; } }
+
+/* flex flex-col items-center justify-center gap-12 pt-12 md:flex-row md:gap-20 */
+.founderRow {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 48px;
+  padding-top: 48px;
+}
+@media (min-width: $tw-md) { .founderRow { flex-direction: row; gap: 80px; } }
+
+/* group relative z-10 flex flex-col items-center text-start md:items-start */
+.founder { position: relative; z-index: 10; display: flex; flex-direction: column; align-items: center; text-align: start; }
+@media (min-width: $tw-md) { .founder { align-items: flex-start; } }
+.founderPhoto img { width: 350px; height: auto; object-fit: cover; }
+
+/* absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 · text-lg font-semibold tracking-wide */
+.founderOverlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+  letter-spacing: 0.025em;
+  opacity: 0;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.founder:hover .founderOverlay { opacity: 1; }
+
+/* mt-4 text-center md:text-start */
+.founderMeta { margin-top: 16px; text-align: center; }
+@media (min-width: $tw-md) { .founderMeta { text-align: start; } }
+/* text-primary text-xl font-semibold */
+.founderName { font-size: 20px; line-height: 28px; font-weight: 600; color: var(--color-primary); }
+/* text-sm text-gray-500 */
+.founderRole { font-size: 14px; line-height: 20px; color: var(--color-gray-500); }
+
+.h8 { height: 32px; }
+
+/* absolute bottom-8 left-10 z-0 hidden md:block md:w-[600px] lg:w-[750px] */
+.bgCircle { position: absolute; bottom: 32px; left: 40px; z-index: 0; display: none; pointer-events: none; }
+@media (min-width: $tw-md) { .bgCircle { display: block; width: 600px; } }
+@media (min-width: $tw-lg) { .bgCircle { width: 750px; } }
+
+/* bg-Peach relative flex flex-col items-center justify-center gap-16 overflow-hidden p-4 py-16 md:min-h-[360px] md:flex-row md:gap-16 md:py-0 */
+.visit {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 64px;
+  overflow: hidden;
+  padding: 64px 16px;
+}
+@media (min-width: $tw-md) { .visit { flex-direction: row; min-height: 360px; padding-block: 0; } }
+
+/* flex h-full min-w-[200px] flex-col items-center justify-start gap-2 space-y-3 */
+.visitItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 8px;
+  height: 100%;
+  min-width: 200px;
+}
+.visitItem > * + * { margin-top: 12px; }
+.visitIcon { width: 48px; height: 48px; color: var(--color-primary); }
+.visitTitle { width: 100%; text-align: center; }
+
+/* min-h-12 max-w-3xs text-center md:max-w-sm lg:max-w-2xs */
+.visitText { min-height: 48px; max-width: 16rem; text-align: center; }
+@media (min-width: $tw-md) { .visitText { max-width: 24rem; } }
+@media (min-width: $tw-lg) { .visitText { max-width: 18rem; } }
+.visitText a { color: var(--color-primary); transition: color 0.3s; }
+.visitText a:hover { color: var(--color-muted); }
+
+/* mx-auto flex w-full flex-col items-center justify-center gap-4 py-16 text-center */
+.director {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  width: 100%;
+  padding-block: 64px;
+  text-align: center;
+}
+
+.directorText { margin-inline: auto; min-height: 0; }
+/* mx-auto max-w-2xs text-center */
+.directorNote { margin-inline: auto; max-width: 18rem; text-align: center; }

@@ -1,0 +1,27 @@
+/* mx-auto flex max-w-[1500px] flex-col gap-4 px-4 py-4 md:px-8 md:py-8 */
+.wrap { display: flex; flex-direction: column; gap: 16px; max-width: var(--container); margin-inline: auto; padding: 16px; }
+@media (min-width: $tw-md) { .wrap { padding: 32px; } }
+/* relative aspect-square w-full md:w-1/2 lg:w-1/3 */
+.imageBox { position: relative; width: 100%; aspect-ratio: 1; }
+@media (min-width: $tw-md) { .imageBox { width: 50%; } }
+@media (min-width: $tw-lg) { .imageBox { width: 33.333%; } }
+.image { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 8px; }
+.content { display: flex; flex-direction: column; gap: 16px; }
+/* Mantine Badge lg, bg rgb(240,245,255), text-primary, text-xs capitalize, radius sm */
+.badge {
+  align-self: flex-start;
+  display: inline-flex;
+  align-items: center;
+  height: 26px;
+  padding-inline: 16px;
+  font-size: 12px;
+  font-weight: 400;
+  text-transform: capitalize;
+  color: var(--color-primary);
+  background: rgb(240, 245, 255);
+  border-radius: 4px;
+}
+/* text-primary font-poppins font-bold text-xl md:text-2xl xl:text-3xl */
+.title { font-family: var(--font-poppins), sans-serif; font-weight: 700; font-size: 20px; line-height: 28px; color: var(--color-primary); }
+@media (min-width: $tw-md) { .title { font-size: 24px; line-height: 32px; } }
+@media (min-width: $tw-xl) { .title { font-size: 30px; line-height: 36px; } }

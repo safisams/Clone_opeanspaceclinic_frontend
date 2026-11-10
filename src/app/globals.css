@@ -1,0 +1,193 @@
+/*
+ * Design tokens + type scale copied from openspaceclinic.com.
+ * Breakpoints (Tailwind defaults): md 768px · lg 1024px · xl 1280px · 2xl 1536px
+ * Every size below is the exact computed value of the original Tailwind classes.
+ */
+:root {
+  --color-primary: #0e2c2e;
+  --color-secondary: #e2f3fb;
+  --color-tertiary: #036369;
+  --color-grey: #565656;
+  --color-muted: #b1c1c9;
+  --color-peach: #fceee7;
+  --color-mystic: #dfe6e9;
+  --color-ivory: #f0eeda;
+  --color-gray-500: #6a7282;
+  --container: 1500px;
+  /* Tailwind's default sans stack — what the original actually renders for body text */
+  --font-sans: ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+* { box-sizing: border-box; }
+
+/* Hide scrollbars (page still scrolls) — matches the original */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+*::-webkit-scrollbar { display: none; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #fff;
+  color: #000;
+  font-family: var(--font-sans);
+  line-height: 1.55;
+  /* clip (not hidden): hidden turns <body> into a scroll container, which breaks the sticky navbar */
+  overflow-x: clip;
+}
+
+h1, h2, h3, h4, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+img, svg { display: block; }
+img { max-width: 100%; height: auto; }
+
+/* max-w-[1500px] mx-auto px-4 md:px-8 */
+.container {
+  width: 100%;
+  max-width: var(--container);
+  margin-inline: auto;
+  padding-inline: 16px;
+}
+@media (min-width: 48em) { .container { padding-inline: 32px; } }
+
+.bg-peach { background: var(--color-peach); }
+.bg-mystic { background: var(--color-mystic); }
+.bg-ivory { background: var(--color-ivory); }
+.bg-secondary { background: var(--color-secondary); }
+
+/* ───── Type scale ───── */
+
+/* Hero h1 — text-4xl md:text-5xl xl:text-6xl, leading 120%, bold, Poppins */
+.t-hero {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  line-height: 1.2;
+  color: #fff;
+}
+@media (min-width: 48em) { .t-hero { font-size: 48px; } }
+@media (min-width: 80em) { .t-hero { font-size: 60px; } }
+
+/* Section h2 — text-2xl md:text-3xl xl:text-4xl, leading-tight (1.25), bold, Poppins */
+.t-h2 {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 700;
+  font-size: 24px;
+  line-height: 1.25;
+  letter-spacing: 0;
+  color: var(--color-primary);
+  overflow-wrap: break-word;
+  width: 100%; /* every heading on the original carries w-full */
+}
+@media (min-width: 48em) { .t-h2 { font-size: 30px; } }
+@media (min-width: 80em) { .t-h2 { font-size: 36px; } }
+/* variant with leading-[120%] */
+.t-h2.lh-120 { line-height: 1.2; }
+
+/* Small h2 — text-lg md:text-xl xl:text-2xl, bold, Poppins (Visit us, FAQ questions…) */
+.t-h2-sm {
+  font-family: var(--font-poppins), sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  color: var(--color-primary);
+  overflow-wrap: break-word;
+}
+@media (min-width: 48em) { .t-h2-sm { font-size: 20px; line-height: 28px; } }
+@media (min-width: 80em) { .t-h2-sm { font-size: 24px; line-height: 32px; } }
+
+/* Card h3 — text-lg md:text-xl xl:text-2xl, bold, pb-2 (inherits body font) */
+.t-h3 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 18px;
+  line-height: 28px;
+  padding-bottom: 8px;
+  color: var(--color-primary);
+}
+@media (min-width: 48em) { .t-h3 { font-size: 20px; line-height: 28px; } }
+@media (min-width: 80em) { .t-h3 { font-size: 24px; line-height: 32px; } }
+
+/* Body — font-inter text-sm xl:text-base leading-relaxed tracking-[2%] text-grey
+ * (on the original the "font-inter" utility resolves to Lato) */
+.t-body {
+  font-family: var(--font-lato), sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: 14px;
+  line-height: 1.625;
+  letter-spacing: 0.02em;
+  color: var(--color-grey);
+}
+@media (min-width: 80em) { .t-body { font-size: 16px; } }
+
+/* Feature body — text-xs md:text-sm xl:text-base */
+.t-body-feature {
+  font-family: var(--font-lato), sans-serif;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 1.625;
+  letter-spacing: 0.02em;
+  color: var(--color-grey);
+}
+@media (min-width: 48em) { .t-body-feature { font-size: 14px; } }
+@media (min-width: 80em) { .t-body-feature { font-size: 16px; } }
+
+/* ───── CTA button ─────
+ * font-poppins text-xs font-semibold h-11.5 px-8 rounded-none border, scale-80 md:scale-100 */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 46px;
+  padding-inline: 32px;
+  font-family: var(--font-poppins), sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  border: 1px solid var(--color-primary);
+  border-radius: 0;
+  cursor: pointer;
+  white-space: nowrap;
+  transform: scale(0.8);
+  transition: background-color 0.3s, color 0.3s;
+}
+@media (min-width: 48em) { .btn { transform: scale(1); } }
+.btn:active { transform: scale(0.78); }
+@media (min-width: 48em) { .btn:active { transform: translateY(1px); } }
+
+.btn-filled { background: var(--color-primary); color: #fff; }
+.btn-filled:hover { background: transparent; color: var(--color-primary); }
+.btn-outline { background: transparent; color: var(--color-primary); }
+.btn-outline:hover { background: var(--color-primary); color: #fff; }
+
+/* ───── Scroll reveal ───── */
+.reveal { opacity: 0; transition: opacity 0.8s ease, transform 0.8s ease; }
+.reveal[data-dir='left'] { transform: translateX(-150px); }
+.reveal[data-dir='right'] { transform: translateX(150px); }
+.reveal[data-dir='up'] { transform: translateY(60px); }
+.reveal[data-dir='up-sm'] { transform: translateY(20px); }
+.reveal[data-dir='up-xs'] { transform: translateY(10px); }
+.reveal[data-dir='card'] { transform: translateY(60px) scale(0.8) rotateX(60deg); }
+.reveal[data-dir='zoom'] { transform: scale(0.9); }
+.reveal[data-visible='true'] { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) {
+  .reveal { opacity: 1; transform: none; transition: none; }
+}
+.reveal[data-dir='flip'] { transform: translateY(40px) scale(0.9) rotateY(-35deg); }
+.reveal[data-dir='flip'][data-visible='true'] { transform: none; }
+
+/* ───── CMS rich text (clinician bios, blog posts) ───── */
+.clinician-html, .blog-html { font-family: var(--font-lato), sans-serif; color: #000; }
+.blog-html img { display: inline-block; }
+.blog-html table { border-collapse: collapse; margin-block: 8px; }
+.blog-html td, .blog-html th { border: 1px solid #ccc; padding: 4px 8px; vertical-align: top; }
+.blog-html ul, .clinician-html ul { padding-left: 1.25em; list-style: disc; }
+.blog-html ol, .clinician-html ol { padding-left: 1.25em; list-style: decimal; }
+.blog-html a, .clinician-html a { text-decoration: underline; }
+
+/* The original 404 is a bare page — hide the site chrome around it */
+body:has(.nf-page) .site-chrome { display: none; }
+.faq-html { font-family: var(--font-lato), sans-serif; font-size: 16px; color: #000; }

@@ -1,0 +1,55 @@
+/* Shared bits used across the inner pages. Comments quote the original Tailwind classes. */
+
+.brMd { display: none; }
+@media (min-width: $tw-md) { .brMd { display: block; } }
+.brLg { display: none; }
+@media (min-width: $tw-lg) { .brLg { display: block; } }
+
+/* py-8 md:py-16 */
+.py8_16 { padding-block: 32px; }
+@media (min-width: $tw-md) { .py8_16 { padding-block: 64px; } }
+/* py-4 md:py-16 */
+.py4_16 { padding-block: 16px; }
+@media (min-width: $tw-md) { .py4_16 { padding-block: 64px; } }
+/* py-4 md:py-8 */
+.py4_8 { padding-block: 16px; }
+@media (min-width: $tw-md) { .py4_8 { padding-block: 32px; } }
+/* pt-16 py-8 lg:py-16 (pt-16 is !important) */
+.pt16 { padding-top: 64px; padding-bottom: 32px; }
+@media (min-width: $tw-lg) { .pt16 { padding-bottom: 64px; } }
+
+/* services intro wrapper: lg:w-1/2 xl:w-5/9 */
+@media (min-width: $tw-xl) { .servicesLeft { width: 55.556%; } }
+/* find intro wrapper: text-center lg:w-1/2 lg:text-start xl:w-full */
+@media (min-width: $tw-xl) { .findLeft { width: 100%; } }
+/* faq intro: w-full md:w-[50%] */
+@media (min-width: $tw-md) { .faqLeft { width: 50%; } }
+/* providers/students: flex flex-col justify-center gap-5 lg:items-start */
+.stackLeft { display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+@media (min-width: $tw-lg) { .stackLeft { align-items: flex-start; } }
+.desktopOnly { display: none; width: 100%; }
+@media (min-width: $tw-lg) { .desktopOnly { display: block; } }
+
+/* Mantine Divider: mx-auto mt-8 max-w-7xl border-t-[#BFBFBF] py-4 */
+.dividerWrap { padding-inline: 0; }
+.divider7xl, .divider1220 {
+  max-width: 80rem;
+  margin: 32px auto 0;
+  padding-block: 16px;
+  border: 0;
+  border-top: 2px solid #bfbfbf; /* Mantine Divider size md */
+}
+.divider1220 { max-width: 1220px; }
+/* mx-auto w-[90%] border-[#D9D9D9] */
+.divider90 { width: 90%; margin: 0 auto; border: 0; border-top: 1px solid #d9d9d9; }
+
+/* bg-Peach px-4 py-4 md:py-16 */
+.featureBlock { padding: 16px; }
+@media (min-width: $tw-md) { .featureBlock { padding-block: 64px; } }
+/* bg-Peach px-4 py-4 md:pb-16 */
+.featureBlockPb { padding: 16px; }
+@media (min-width: $tw-md) { .featureBlockPb { padding-bottom: 64px; } }
+
+/* bg-Peach px-4 py-4 text-center md:py-16 */
+.cardsSection { padding: 16px; text-align: center; }
+@media (min-width: $tw-md) { .cardsSection { padding-block: 64px; } }
