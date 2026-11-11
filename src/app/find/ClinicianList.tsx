@@ -31,6 +31,7 @@ export function ClinicianList() {
 
   // How many cards are shown; resets to PAGE whenever the search / filter / sort changes.
   const filterKey = `${query}|${category}|${sort}`;
+  const [initialKey] = useState(filterKey); // the search / filter / sort the page opened with
   const [paging, setPaging] = useState({ key: filterKey, count: PAGE });
   const visible = paging.key === filterKey ? paging.count : PAGE;
   const sentinel = useRef<HTMLDivElement>(null);
@@ -54,7 +55,7 @@ export function ClinicianList() {
         <div className={classes.toolbar}>
           <h1 className={classes.title}>Our Clinicians</h1>
           <div className={classes.tools}>
-            <TextInput size="sm" radius={0} placeholder="Search Clinicians" value={query} onChange={(e) => setQuery(e.currentTarget.value)} />
+            <TextInput size="sm" radius={0} classNames={{ input: classes.search }} placeholder="Search Clinicians" value={query} onChange={(e) => setQuery(e.currentTarget.value)} />
             <Menu position="bottom-end">
               <Menu.Target>
                 <p className={classes.sort}>
@@ -91,8 +92,8 @@ export function ClinicianList() {
         </div>
 
         <div className={classes.grid}>
-          {results.slice(0, visible).map((c) => (
-            <Reveal key={`${category}-${c.slug}`} dir="flip">
+          {results.slice(0, visible).map((c, i) => {
+            const card = (
               <Link href={`/portfolio/${c.slug}`}>
                 <div className={classes.card}>
                   <div className={classes.photo}>
@@ -105,8 +106,17 @@ export function ClinicianList() {
                   <p className="t-body">{c.card!.title}</p>
                 </div>
               </Link>
-            </Reveal>
-          ))}
+            );
+
+            // First batch on initial load: show straight away, no animation
+            if (filterKey === initialKey && i < PAGE) return <div key={c.slug}>{card}</div>;
+
+            return (
+              <Reveal key={`${category}-${c.slug}`} dir="flip">
+                {card}
+              </Reveal>
+            );
+          })}
           <div ref={sentinel} className={classes.sentinel} />
         </div>
       </div>

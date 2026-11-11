@@ -18,6 +18,14 @@
 @media (min-width: $tw-md) { .title { font-size: 30px; } }
 @media (min-width: $tw-xl) { .title { font-size: 36px; } }
 
+/* search input: white background, dark text, light gray border */
+.search {
+  background-color: #fff !important;
+  color: #2b2b2b !important;
+  border: 1px solid #d1d5dc !important;
+}
+.search::placeholder { color: #a3a3a3; }
+
 /* flex items-center gap-1 cursor-pointer (Mantine Text, 16px) */
 .sort { display: flex; align-items: center; gap: 4px; cursor: pointer; font-size: 16px; color: #000; }
 
