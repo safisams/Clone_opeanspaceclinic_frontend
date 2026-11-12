@@ -1,15 +1,14 @@
-import '@mantine/core/styles.css';
 import './globals.css';
 
 import type { Metadata } from 'next';
 import { Lato, Poppins } from 'next/font/google';
 import { ColorSchemeScript, MantineProvider, mantineHtmlProps } from '@mantine/core';
-import { theme } from '@/theme';
-import { Header } from '@/components/Header';
-import { Footer } from '@/components/Footer';
-import { ContactProvider } from '@/components/ContactDrawer';
+import { theme } from '@/lib/theme';
+import { Footer } from '@/components/layout/Footer';
+import { Header } from '@/components/layout/Header';
+import { ContactProvider } from '@/features/contact/ContactDrawer';
 
-// The original only loads Poppins (headings, nav, buttons) and Lato (body copy).
+// Poppins: headings, nav, buttons (font-heading). Lato: body copy (font-body).
 const poppins = Poppins({ subsets: ['latin'], weight: ['400', '500', '600', '700'], variable: '--font-poppins' });
 const lato = Lato({ subsets: ['latin'], weight: ['400', '700', '900'], variable: '--font-lato' });
 
@@ -26,10 +25,11 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" {...mantineHtmlProps} className={`${poppins.variable} ${lato.variable}`}>
       <head>
-        <ColorSchemeScript defaultColorScheme="light" />
+        {/* The site is light-only: force it so a dark OS / saved preference can't darken the page */}
+        <ColorSchemeScript forceColorScheme="light" />
       </head>
       <body>
-        <MantineProvider theme={theme} defaultColorScheme="light">
+        <MantineProvider theme={theme} forceColorScheme="light">
           <ContactProvider>
             <Header />
             <main>{children}</main>

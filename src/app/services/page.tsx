@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
-import { services } from '@/data/site';
-import { CtaBand, Feature, FeatureSpacer, HeroBanner, PageIntro } from '@/components/Sections';
-import classes from '../pages.module.css';
+import { services } from '@/data/services';
+import { Divider } from '@/components/ui';
+import { CtaBand, Feature, FeatureSpacer, HeroBanner, PageIntro } from '@/components/sections';
 
 export const metadata: Metadata = { title: 'Services - Openspaceclinic' };
 
@@ -11,19 +11,16 @@ export default function ServicesPage() {
       <HeroBanner image="/bg/service.svg" lines={['Our services']} />
 
       <div className="bg-peach">
-        <PageIntro title="Therapy has the power to improve our lives" titleWidth="half" leftClass={classes.servicesLeft} className={classes.py8_16}>
-          <p className="t-body">
+        <PageIntro title="Therapy has the power to improve our lives" titleWidth="half" leftClassName="xl:w-5/9" className="py-8 md:py-16">
+          <p className="type-body">
             Our range of therapeutic services is available to all. We welcome adults of all ages, children, adolescents, couples, and families. Embrace the benefits without any complications.{' '}
           </p>
         </PageIntro>
-        {/* mx-auto mt-8 max-w-7xl border-t-[#BFBFBF] py-4 */}
-        <div className={classes.dividerWrap}>
-          <hr className={classes.divider7xl} />
-        </div>
+        <Divider />
       </div>
 
-      {/* bg-Peach px-4 py-4 md:py-16 */}
-      <div className={`bg-peach ${classes.featureBlock}`}>
+      {/* Services alternate image left / right */}
+      <div className="bg-peach p-4 md:py-16">
         {services.map((s, i) => (
           <div key={s.title}>
             <Feature image={s.image} title={s.title} cta={s.cta} reverse={i % 2 === 1} circle={s.circle}>
@@ -40,7 +37,7 @@ export default function ServicesPage() {
         text={
           <>
             Are you a professional provider of one the services listed above? Reach out to
-            <br className={classes.brMd} />
+            <br className="hidden md:block" />
             see how collaborating with openspace clinic can benefit your practice.
           </>
         }

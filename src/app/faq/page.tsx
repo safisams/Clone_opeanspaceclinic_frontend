@@ -1,9 +1,7 @@
 import type { Metadata } from 'next';
-import { faqs } from '@/data/site';
-import { HeroBanner, PageIntro } from '@/components/Sections';
-import { FaqAccordion } from './FaqAccordion';
-import pages from '../pages.module.css';
-import classes from './faq.module.css';
+import { faqs } from '@/data/faqs';
+import { HeroBanner, PageIntro } from '@/components/sections';
+import { FaqAccordion } from '@/features/faq/FaqAccordion';
 
 export const metadata: Metadata = { title: 'FAQ - Openspaceclinic' };
 
@@ -12,27 +10,26 @@ export default function FaqPage() {
     <>
       <HeroBanner image="/bg/faq.svg" lines={['Frequently asked questions']} />
 
-      {/* bg-Peach px-4 py-8 */}
-      <div className="bg-peach" style={{ padding: '32px 16px' }}>
+      <div className="bg-peach px-4 py-8">
         <PageIntro
-          leftClass={pages.faqLeft}
-          className={pages.py4_8}
+          leftClassName="md:w-1/2"
+          className="py-4 md:py-8"
           title={
             <>
               {' '}
-              We are here to <br className={pages.brLg} /> support you
+              We are here to <br className="hidden lg:block" /> support you
             </>
           }
         >
-          <p className="t-body">Find quick answers to common questions about our services, booking, and memberships.</p>
-          <p className="t-body">If you need more information, feel free to reach out — we’re here to help.</p>
+          <p className="type-body">Find quick answers to common questions about our services, booking, and memberships.</p>
+          <p className="type-body">If you need more information, feel free to reach out — we’re here to help.</p>
         </PageIntro>
       </div>
 
       <div className="bg-ivory">
-        <div className={classes.grid}>
-          <div className={classes.left}>
-            <h2 className={`t-h2 ${classes.title}`}>FAQ</h2>
+        <div className="mx-auto grid max-w-site grid-cols-1 items-start justify-center gap-4 p-8 lg:grid-cols-2 lg:p-16">
+          <div className="flex flex-col gap-4 text-center lg:text-start">
+            <h2 className="type-h2">FAQ</h2>
           </div>
           <div>
             <FaqAccordion items={faqs} />

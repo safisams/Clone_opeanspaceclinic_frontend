@@ -1,42 +1,15 @@
 import type { Metadata } from 'next';
 import { site } from '@/data/site';
-import { CtaBand, CtaButton, Feature, FeatureSpacer, HeroBanner, PageIntro, Pillars } from '@/components/Sections';
-import pages from '../pages.module.css';
-import classes from './students.module.css';
+import { applicationDocuments, trainingPillars } from '@/data/students';
+import { Button, Divider } from '@/components/ui';
+import { CtaBand, Feature, FeatureSpacer, HeroBanner, PageIntro, Pillars } from '@/components/sections';
 
 export const metadata: Metadata = { title: 'For Students - Openspaceclinic' };
-
-const row1 = [
-  {
-    title: 'Supportive & Mentorship-Focused Culture',
-    icon: '/images/icon6.svg',
-    text: 'Enjoy ongoing guidance, thoughtful feedback, and a collegial team atmosphere dedicated to your professional growth.',
-  },
-  {
-    title: 'Learn from Diverse Experts',
-    icon: '/images/icon4.svg',
-    text: 'Our multidisciplinary team (psychologists, neuropsychologists, family therapists, social workers and counsellors) offers rich perspectives and collaborative care approaches.',
-  },
-];
-const row2 = [
-  {
-    title: 'Our Structured Training Program',
-    icon: '/images/icon5.svg',
-    text: 'Fosters interdisciplinary learning with students from diverse programs; offers individual, group, and peer supervision, and includes training in the business of private practice, along with opportunities for community engagement.',
-  },
-  {
-    title: 'Broad Clinical Experience',
-    icon: '/images/icon8.svg',
-    text: 'Work with clients of all ages and backgrounds on issues including anxiety, depression, trauma, OCD, eating disorders, and more. Gain hands-on experience in individual, couples, family and group therapy.',
-  },
-];
-
-const documents = ['Curriculum vitae (CV)', 'Cover letter', 'Academic transcript', 'Two letters of recommendation'];
 
 export default function ForStudentsPage() {
   return (
     <>
-      <HeroBanner image="/bg/service.svg" lines={['Clinical training for graduate students']} titleClass={classes.heroTitle} />
+      <HeroBanner image="/bg/service.svg" lines={['Clinical training for graduate students']} titleClassName="lg:w-[60%]" />
 
       <div className="bg-peach">
         <PageIntro
@@ -45,47 +18,46 @@ export default function ForStudentsPage() {
               Benefits of training at <br /> openspace
             </>
           }
-          leftClass={pages.stackLeft}
-          className={pages.pt16}
+          leftClassName="flex flex-col justify-center gap-5 lg:items-start"
+          className="pt-16 pb-8 lg:pb-16"
           aside={
-            <div className={pages.desktopOnly}>
-              <CtaButton variant="outline" contact className={classes.mt2}>
+            <div className="hidden w-full lg:block">
+              <Button variant="outline" contact className="mt-2">
                 Get in touch
-              </CtaButton>
+              </Button>
             </div>
           }
         >
-          <p className="t-body">
+          <p className="type-body">
             Are you a graduate student looking for meaningful clinical training in a collaborative and supportive environment or a social worker working towards your psychotherapy permit? <br /> <br />
             We offer practicum and internship positions to help you build strong clinical skills, gain diverse experience, and develop confidently as a mental health professional. We also offer opportunities for supervised practice for doctoral students as well as licensed clinicians working towards the OPQ psychotherapy permit.
           </p>
         </PageIntro>
-        <hr className={pages.divider90} />
+        <Divider variant="thin" />
       </div>
 
-      <div className={`bg-peach ${pages.cardsSection}`}>
-        <h2 className="t-h2 lh-120">Clinical Training Opportunities</h2>
-        <div className={classes.mt8}>
-          <Pillars items={row1} />
-        </div>
-        <div className={classes.mt8}>
-          <Pillars items={row2} />
-        </div>
-        <hr className={pages.divider7xl} />
+      <div className="bg-peach p-4 text-center md:py-16">
+        <h2 className="type-h2 leading-[1.2]">Clinical Training Opportunities</h2>
+        {trainingPillars.map((row) => (
+          <div key={row[0].title} className="mt-8">
+            <Pillars items={row} />
+          </div>
+        ))}
+        <Divider />
       </div>
 
-      <div className={`bg-peach ${pages.featureBlockPb}`}>
+      <div className="bg-peach p-4 md:pb-16">
         <Feature image="/services/service6.svg" title="Ready to Apply?" reverse>
-          <p className="t-body">
+          <p className="type-body">
             We are now accepting applications for the 2026–2027 academic year. Send the following to :{' '}
-            <a href={`mailto:${site.email}`} className={classes.email}>
+            <a href={`mailto:${site.email}`} className="font-bold text-blue-500 underline">
               {site.email}
             </a>
           </p>
-          <ul className={classes.docs}>
-            {documents.map((d) => (
-              <li key={d}>
-                <span className={classes.bullet}>•</span>
+          <ul className="mt-8 flex flex-col text-start">
+            {applicationDocuments.map((d) => (
+              <li key={d} className="flex items-center gap-3 pb-1 text-[#585858]">
+                <span className="text-3xl">•</span>
                 <span>{d}</span>
               </li>
             ))}
